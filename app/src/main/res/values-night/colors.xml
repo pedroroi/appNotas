@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta escura: preto puro, cartões grafite, destaque amarelo. -->
+    <color name="accent">#FFD60A</color>
+    <color name="on_accent">#1C1C1E</color>
+    <color name="accent_container">#4A3F00</color>
+    <color name="on_accent_container">#FFE57A</color>
+
+    <color name="background">#000000</color>
+    <color name="surface">#1C1C1E</color>
+    <color name="on_surface">#F2F2F7</color>
+    <color name="on_surface_variant">#8E8E93</color>
+    <color name="divider">#38383A</color>
+
+    <color name="surface_container_lowest">#0E0E0F</color>
+    <color name="surface_container_low">#1C1C1E</color>
+    <color name="surface_container">#232325</color>
+    <color name="surface_container_high">#2C2C2E</color>
+    <color name="surface_container_highest">#3A3A3C</color>
+
+    <color name="destructive">#FF453A</color>
+</resources>

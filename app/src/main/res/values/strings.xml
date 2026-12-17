@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notas</string>
+
+    <!-- Lista -->
+    <string name="new_note">Nova nota</string>
+    <string name="note_untitled">Nova nota</string>
+    <string name="note_no_preview">Sem texto adicional</string>
+    <string name="date_yesterday">Ontem</string>
+    <string name="action_search">Buscar</string>
+    <string name="search_hint">Buscar</string>
+    <string name="empty_notes">Nenhuma nota ainda.\nToque no lápis para começar.</string>
+    <string name="empty_search">Nenhum resultado</string>
+    <string name="note_deleted">Nota apagada</string>
+    <string name="undo">Desfazer</string>
+
+    <!-- Editor -->
+    <string name="action_back">Voltar</string>
+    <string name="action_delete">Apagar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete_dialog_title">Apagar esta nota?</string>
+    <string name="delete_dialog_message">Esta ação não pode ser desfeita.</string>
+    <string name="editor_hint">Comece a escrever…</string>
+
+    <!-- Barra de formatação -->
+    <string name="format_size">Tamanho do texto</string>
+    <string name="format_bold">Negrito</string>
+    <string name="format_italic">Itálico</string>
+    <string name="format_numbered_list">Lista numerada</string>
+    <string name="format_bulleted_list">Lista com marcadores</string>
+    <string name="format_size_label" translatable="false">Aa</string>
+    <string name="format_bold_label" translatable="false">B</string>
+    <string name="format_italic_label" translatable="false">I</string>
+    <string name="format_numbered_label" translatable="false">1.</string>
+    <string name="format_bullet_label" translatable="false">•</string>
+
+    <!-- Tamanhos -->
+    <string name="size_title">Título</string>
+    <string name="size_heading">Cabeçalho</string>
+    <string name="size_subheading">Subtítulo</string>
+    <string name="size_body">Corpo</string>
+    <string name="size_small">Pequeno</string>
+</resources>
