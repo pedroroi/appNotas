@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorSurface"
+        app:menu="@menu/menu_note_editor"
+        app:navigationContentDescription="@string/action_back"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="?attr/colorPrimary" />
+
+    <TextView
+        android:id="@+id/dateLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="6dp"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="12sp" />
+
+    <com.notas.app.presentation.editor.richtext.RichEditText
+        android:id="@+id/editor"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@null"
+        android:gravity="top|start"
+        android:hint="@string/editor_hint"
+        android:importantForAutofill="no"
+        android:inputType="textMultiLine|textCapSentences"
+        android:lineSpacingMultiplier="1.2"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="8dp"
+        android:saveEnabled="false"
+        android:scrollbars="vertical"
+        android:textColor="?attr/colorOnSurface"
+        android:textColorHint="?attr/colorOnSurfaceVariant"
+        android:textSize="17sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?attr/colorOutlineVariant" />
+
+    <LinearLayout
+        android:id="@+id/formattingBar"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="?attr/colorSurface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonSize"
+            style="@style/Widget.Notas.FormatButton"
+            android:checkable="false"
+            android:contentDescription="@string/format_size"
+            android:text="@string/format_size_label" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonBold"
+            style="@style/Widget.Notas.FormatButton"
+            android:contentDescription="@string/format_bold"
+            android:text="@string/format_bold_label"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonItalic"
+            style="@style/Widget.Notas.FormatButton"
+            android:contentDescription="@string/format_italic"
+            android:fontFamily="serif"
+            android:text="@string/format_italic_label"
+            android:textStyle="italic" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonNumberedList"
+            style="@style/Widget.Notas.FormatButton"
+            android:checkable="false"
+            android:contentDescription="@string/format_numbered_list"
+            android:text="@string/format_numbered_label" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonBulletList"
+            style="@style/Widget.Notas.FormatButton"
+            android:checkable="false"
+            android:contentDescription="@string/format_bulleted_list"
+            android:text="@string/format_bullet_label" />
+
+    </LinearLayout>
+
+</LinearLayout>
